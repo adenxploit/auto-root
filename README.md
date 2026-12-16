@@ -1,0 +1,2 @@
+# auto-root
+pikir sendiri
