@@ -1,0 +1,46 @@
+[
+  {
+    "id": "CVE-2021-4034",
+    "name": "PwnKit",
+    "type": "userspace",
+    "kernel_min": null,
+    "kernel_max": null,
+    "prereq": ["pkexec_suid"],
+    "exploit_path": "exploits/cve-2021-4034/cve-2021-4034",
+    "panic": false,
+    "notes": "pkexec SUID required, kernel-independent"
+  },
+  {
+    "id": "CVE-2022-0847",
+    "name": "DirtyPipe",
+    "type": "kernel",
+    "kernel_min": "5.8",
+    "kernel_max": "5.16.11",
+    "prereq": [],
+    "exploit_path": "exploits/cve-2022-0847/exploit",
+    "panic": false,
+    "notes": "Deterministic, no race. Fixed in 5.16.11/5.15.25/5.10.102"
+  },
+  {
+    "id": "CVE-2024-1086",
+    "name": "nf_tables UAF",
+    "type": "kernel",
+    "kernel_min": "5.14",
+    "kernel_max": "6.6",
+    "prereq": ["userns", "nf_tables"],
+    "exploit_path": "exploits/cve-2024-1086/exploit",
+    "panic": true,
+    "notes": "Needs unprivileged userns + nf_tables. Kernel panic after exploit"
+  },
+  {
+    "id": "CVE-2026-31431",
+    "name": "Copy Fail (AF_ALG)",
+    "type": "kernel",
+    "kernel_min": "4.14",
+    "kernel_max": "6.19",
+    "prereq": ["mmap_min_addr_zero", "algif_aead"],
+    "exploit_path": "exploits/cve-2026-31431/exploit",
+    "panic": false,
+    "notes": "Needs mmap_min_addr=0/4096 and algif_aead module"
+  }
+]
